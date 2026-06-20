@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\EDP\fayada\fayada\bin\Debug\net10.0\fayada.exe
+C:\Users\User\Desktop\EDP\fayada\fayada\bin\Debug\net10.0\fayada.deps.json
+C:\Users\User\Desktop\EDP\fayada\fayada\bin\Debug\net10.0\fayada.runtimeconfig.json
+C:\Users\User\Desktop\EDP\fayada\fayada\bin\Debug\net10.0\fayada.dll
+C:\Users\User\Desktop\EDP\fayada\fayada\bin\Debug\net10.0\fayada.pdb
+C:\Users\User\Desktop\EDP\fayada\fayada\obj\Debug\net10.0\fayada.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\EDP\fayada\fayada\obj\Debug\net10.0\fayada.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\EDP\fayada\fayada\obj\Debug\net10.0\fayada.AssemblyInfo.cs
+C:\Users\User\Desktop\EDP\fayada\fayada\obj\Debug\net10.0\fayada.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\EDP\fayada\fayada\obj\Debug\net10.0\fayada.dll
+C:\Users\User\Desktop\EDP\fayada\fayada\obj\Debug\net10.0\refint\fayada.dll
+C:\Users\User\Desktop\EDP\fayada\fayada\obj\Debug\net10.0\fayada.pdb
+C:\Users\User\Desktop\EDP\fayada\fayada\obj\Debug\net10.0\fayada.genruntimeconfig.cache
+C:\Users\User\Desktop\EDP\fayada\fayada\obj\Debug\net10.0\ref\fayada.dll
